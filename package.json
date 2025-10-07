@@ -1,0 +1,17 @@
+{
+  "name": "fandom-service",
+  "version": "0.1.0",
+  "description": "Small microservice to fetch character images from Fandom wikis using fandomscraper",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "NODE_ENV=development node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-cache": "^5.1.2",
+    "cors": "^2.8.5",
+    "fandomscraper": "^1.0.0"
+  }
+}
